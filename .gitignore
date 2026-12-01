@@ -1,0 +1,15 @@
+# Python environment & secrets
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+backend/disasterguard.db
+backend/protected_uploads/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.log
